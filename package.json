@@ -1,0 +1,34 @@
+{
+	"name": "generic-web-scraper",
+	"version": "1.0.0",
+	"description": "A generic web scraper for collecting leads from Google searches",
+	"main": "index.js",
+	"scripts": {
+		"start": "node index.js",
+		"help": "node index.js help",
+		"test-captcha": "node test-captcha.js"
+	},
+	"keywords": [
+		"scraper",
+		"google",
+		"leads",
+		"web-scraping",
+		"automation"
+	],
+	"author": "Your Name",
+	"license": "MIT",
+	"dependencies": {
+		"2captcha": "^3.0.5-2",
+		"axios": "^1.6.0",
+		"cheerio": "^1.0.0-rc.12",
+		"csv-writer": "^1.6.0",
+		"delay": "^5.0.0",
+		"dotenv": "^16.3.1",
+		"puppeteer": "^24.12.1",
+		"user-agents": "^1.0.1354",
+		"xlsx": "^0.18.5"
+	},
+	"devDependencies": {
+		"nodemon": "^3.0.1"
+	}
+}
